@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0f0d;
+  --color-bg-alt: #101613;
+  --color-card: #151c18;
+  --color-card-line: rgba(207, 255, 92, 0.14);
+  --color-lime: #cfff5c;
+  --color-lime-dim: #9fd93a;
+  --color-text: #f7f5f0;
+  --color-text-muted: #8fa39b;
+
+  --font-display: var(--font-bebas-neue), sans-serif;
+  --font-body: var(--font-poppins), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+}
